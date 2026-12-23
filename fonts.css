@@ -1,0 +1,12 @@
+@font-face{font-family:'Shrik';src:url(fonts/shrikhand.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Gochi';src:url(fonts/gochi.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Lalezar';src:url(fonts/lalezar-arabic.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-arabic-400.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-arabic-600.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-arabic-700.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
+@font-face{font-family:'Lalezar';src:url(fonts/lalezar-latin.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+20AC,U+2212}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-latin-400.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+20AC,U+2212}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-latin-600.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+20AC,U+2212}
+@font-face{font-family:'PlexAr';src:url(fonts/plexar-latin-700.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+20AC,U+2212}
+@font-face{font-family:'PlexMono';src:url(fonts/plexmono-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'PlexMono';src:url(fonts/plexmono-700.woff2) format('woff2');font-weight:700;font-display:swap}
